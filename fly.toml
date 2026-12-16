@@ -1,0 +1,15 @@
+# Déploiement du serveur sur Fly.io (TCP brut) : `fly launch --no-deploy` puis `fly deploy`
+app = "neon-drift-server"
+primary_region = "cdg"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[[services]]
+  protocol = "tcp"
+  internal_port = 5555
+  auto_stop_machines = "off"
+  min_machines_running = 1
+
+  [[services.ports]]
+    port = 5555

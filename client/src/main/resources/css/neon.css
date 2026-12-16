@@ -1,0 +1,221 @@
+/* Thème néon / arcade de NEON DRIFT */
+.root {
+    -fx-font-family: "Segoe UI", "Consolas", sans-serif;
+}
+
+.title {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 84px;
+    -fx-font-weight: bold;
+    -fx-text-fill: linear-gradient(to right, #00f0ff, #b46bff 55%, #ff3df2);
+    -fx-effect: dropshadow(gaussian, rgba(0, 240, 255, 0.55), 34, 0.35, 0, 0);
+}
+
+.subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: rgba(190, 230, 255, 0.65);
+    -fx-letter-spacing: 6;
+}
+
+.panel {
+    -fx-background-color: rgba(4, 9, 24, 0.74);
+    -fx-background-radius: 14;
+    -fx-border-color: rgba(0, 240, 255, 0.35);
+    -fx-border-radius: 14;
+    -fx-border-width: 1.5;
+    -fx-padding: 28 34 28 34;
+    -fx-effect: dropshadow(gaussian, rgba(0, 200, 255, 0.28), 30, 0.2, 0, 0);
+}
+
+.panel-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8ff6ff;
+}
+
+.neon-button {
+    -fx-background-color: rgba(6, 16, 36, 0.8);
+    -fx-background-radius: 8;
+    -fx-border-color: #00f0ff;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+    -fx-text-fill: #dcfcff;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 11 34 11 34;
+    -fx-cursor: hand;
+    -fx-min-width: 280;
+    -fx-alignment: center-left;
+}
+
+.neon-button:hover {
+    -fx-background-color: rgba(0, 240, 255, 0.2);
+    -fx-effect: dropshadow(gaussian, #00f0ff, 22, 0.45, 0, 0);
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+}
+
+.neon-button:pressed {
+    -fx-background-color: rgba(0, 240, 255, 0.4);
+}
+
+.neon-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.neon-button.magenta {
+    -fx-border-color: #ff3df2;
+}
+
+.neon-button.magenta:hover {
+    -fx-background-color: rgba(255, 61, 242, 0.2);
+    -fx-effect: dropshadow(gaussian, #ff3df2, 22, 0.45, 0, 0);
+}
+
+.neon-button.ready {
+    -fx-border-color: #7dff6a;
+    -fx-background-color: rgba(125, 255, 106, 0.2);
+}
+
+.field {
+    -fx-background-color: rgba(255, 255, 255, 0.07);
+    -fx-background-radius: 6;
+    -fx-border-color: rgba(0, 240, 255, 0.45);
+    -fx-border-radius: 6;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.35);
+    -fx-font-size: 16px;
+    -fx-padding: 8 12 8 12;
+}
+
+.field:focused {
+    -fx-border-color: #00f0ff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 240, 255, 0.7), 12, 0.3, 0, 0);
+}
+
+.field-label {
+    -fx-text-fill: rgba(190, 230, 255, 0.8);
+    -fx-font-size: 13px;
+}
+
+.status {
+    -fx-text-fill: #ffd27f;
+    -fx-font-size: 14px;
+}
+
+.status.error {
+    -fx-text-fill: #ff6b86;
+}
+
+.player-row {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+    -fx-background-radius: 8;
+    -fx-padding: 9 16 9 16;
+}
+
+.player-name {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+}
+
+.player-state {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.rank {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 20px;
+    -fx-text-fill: rgba(255, 255, 255, 0.55);
+    -fx-min-width: 34;
+}
+
+.score {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8ff6ff;
+}
+
+.countdown {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 64px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7dff6a;
+    -fx-effect: dropshadow(gaussian, rgba(125, 255, 106, 0.7), 24, 0.3, 0, 0);
+}
+
+.gameover-title {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 68px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff4d6d;
+    -fx-effect: dropshadow(gaussian, rgba(255, 77, 109, 0.6), 28, 0.3, 0, 0);
+}
+
+.victory-title {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 68px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffe14d;
+    -fx-effect: dropshadow(gaussian, rgba(255, 225, 77, 0.6), 28, 0.3, 0, 0);
+}
+
+.title-small {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 56px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #dcfcff;
+    -fx-effect: dropshadow(gaussian, rgba(0, 240, 255, 0.5), 24, 0.3, 0, 0);
+}
+
+/* colonne d'interface alignée à gauche, dégradé sombre qui laisse voir la 3D à droite */
+.menu-column {
+    -fx-background-color: linear-gradient(to right, rgba(2, 4, 14, 0.9) 0%, rgba(2, 4, 14, 0.72) 70%, rgba(2, 4, 14, 0) 100%);
+    -fx-padding: 40 70 40 64;
+}
+
+.footer {
+    -fx-text-fill: rgba(190, 230, 255, 0.35);
+    -fx-font-size: 12px;
+}
+
+.neon-button.quiet {
+    -fx-border-color: rgba(190, 230, 255, 0.35);
+    -fx-font-size: 15px;
+}
+
+.seg {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(0, 240, 255, 0.3);
+    -fx-border-radius: 8;
+    -fx-text-fill: rgba(220, 252, 255, 0.8);
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.seg:hover {
+    -fx-background-color: rgba(0, 240, 255, 0.15);
+}
+
+.seg:selected {
+    -fx-background-color: rgba(0, 240, 255, 0.32);
+    -fx-border-color: #00f0ff;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0, 240, 255, 0.55), 14, 0.3, 0, 0);
+}
+
+.story-text {
+    -fx-text-fill: rgba(220, 240, 255, 0.92);
+    -fx-font-size: 18px;
+    -fx-line-spacing: 5;
+}
+
+.objective {
+    -fx-text-fill: #ffe14d;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
